@@ -48,11 +48,7 @@
 				"outputs": [
 					{
 						"referenceName": "ds_adls_parquet",
-						"type": "DatasetReference",
-						"parameters": {
-							"container": "landing",
-							"folder": "test"
-						}
+						"type": "DatasetReference"
 					}
 				]
 			}
